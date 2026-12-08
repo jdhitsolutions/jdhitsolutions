@@ -6,6 +6,12 @@ Here are the latest issues from the [PowerShell newsletter](https://jdhitsolutio
 
 [//]: # (start links)
 
+- [Migrating Scheduled PowerShell Jobs](https://buttondown.com/behind-the-powershell-pipeline/archive/migrating-scheduled-powershell-jobs/)
+- [The Journey To Discovery](https://buttondown.com/behind-the-powershell-pipeline/archive/the-journey-to-discovery/)
+- [The Journey To PowerShell 7](https://buttondown.com/behind-the-powershell-pipeline/archive/the-journey-to-powershell-7/)
+- [November 2026 PowerShell Potluck](https://buttondown.com/behind-the-powershell-pipeline/archive/november-2026-powershell-potluck/)
+- [Solving The PowerShell File Class Challenge](https://buttondown.com/behind-the-powershell-pipeline/archive/solving-the-powershell-file-class-challenge/)
+- [PowerShell Pipeline Processing](https://buttondown.com/behind-the-powershell-pipeline/archive/powershell-pipeline-processing/)
 
 [//]: # (end links)
 
